@@ -1,2 +1,2 @@
-# 539_w26_wk3_inclass
-Beautiful css website for w3
+# Intro to CSS Activity
+Week 2 or 3 in-class exercises for intro to CSS
